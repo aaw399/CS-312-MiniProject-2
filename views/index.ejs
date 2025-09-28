@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="/style.css"> <!-- links to external css file-->
+    <title>Have a name? Get a joke.🌸</title>
+  </head>
+  <body>
+    <h1>What does your name have in store?</h1> <!-- main heading home page-->
+    <p>Type your name and get a personalized joke!!</p> <!-- instructions for user-->
+
+    <form action="/joke" method="get"> <!-- form to get users name/sends GET request to /joke route -->
+      <label for="name">Enter your name:</label>
+      <input type="text" id="name" name="name" required>
+      <button type="submit">Get a Joke</button>
+    </form>
+  </body>
+</html>
